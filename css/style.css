@@ -1,0 +1,50 @@
+*{
+
+    margin: 0;
+    padding: 0;
+
+}
+
+body {
+
+
+    width: 512px;
+
+}
+
+header {
+
+    border-bottom: 2px solid black;
+    padding: 10px 0 10px 0;
+
+}
+
+header>h1{
+
+    margin-left: 10px;
+
+}
+
+footer{
+
+    border-top: 2px solid black;
+
+}
+
+footer > p {
+
+    margin-left: 10px;
+    padding: 10px 0 10px 0;
+
+}
+
+
+.card{
+
+    border: 2px solid black;
+    padding: 20px 10px;
+    width: 80%;
+    margin: 15px auto 10px auto;
+    min-height: 100px;
+
+}
